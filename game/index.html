@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideline GP - Tidecoil Circuit Racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #06283d; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  canvas { display: block; background: #1a7a9e; box-shadow: 0 12px 48px rgba(0,0,0,0.5); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="status" class="sr-only" aria-live="polite">Tideline GP loading</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
